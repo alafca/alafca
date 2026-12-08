@@ -1,10 +1,10 @@
 # Alejandro Afonso
 
-Mathematician turned AI Engineer with 5+ years of experience. I build LLM agents, retrieval systems, computer vision and other ML pipelines; I handle training, evaluation, deployment, monitoring and maintenance as well. Also data science. Currently working remotely for In2AI, an AI consultancy in Madrid.
+Mathematician turned AI Engineer with 5+ years of experience. I build LLM agents, retrieval systems, computer vision and other ML pipelines; I handle training, evaluation, deployment, monitoring and maintenance as well. Also data science. 
 
-Before that, two years of clinical machine learning research at Uniklinikum Erlangen — biomarker discovery and treatment-response prediction on oncology data, which produced three publications.
+I have two years of experience clinical machine learning research at Uniklinikum Erlangen — biomarker discovery and treatment-response prediction on oncology data, which produced two publications thus far, with some more down the road.
 
-And before that, almost two years at a fintech startup in Austria, where I worked on fraudulent market activity detection and built a full-stack GenAI app, shortly after the release of ChatGPT.
+Before that, almost two years at a fintech startup in Austria, where I worked on market analysis, fraudulent market activity detection and built a full-stack GenAI app, shortly after the release of ChatGPT.
 
 ## Interests
 
