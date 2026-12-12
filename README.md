@@ -8,9 +8,10 @@ Before that, almost two years at a fintech startup in Austria, where I worked on
 
 ## Interests
 
-- The intersection of AI and healthcare.
-- Fine-tuning, alignment and monitoring of LLMs.
-- Implementing agentic workflows for maximal efficiency.
+- The intersection of AI and healthcare and finance.
+- (Semi-)autonomous agentic systems that work for you in the background.
+- Evaluation harnesses for GenAI systems.
+- The philosophical meaning of AI (_What makes it intelligent?_ _What is the difference with human intelligence?_)
 - Actually not using AI when the human element is what matters.
 
 ## Projects
