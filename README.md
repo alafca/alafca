@@ -15,9 +15,9 @@ Before that, almost two years at a fintech startup in Austria, where I worked on
 
 ## Projects
 
-<a href="https://github.com/alafca/kaptn"><img src="kaptn.png" width="640" alt="kaptn: run Claude Code, Codex, opencode and other coding agents side by side"></a>
+<a href="https://github.com/alafca/kaptn"><img src="kaptn.png" width="80" alt="kaptn's logo: an anchor"></a>
 
-**[kaptn](https://github.com/alafca/kaptn)**: one desktop app for all your coding agents. See which one needs you, keep panes across reboots, switch accounts, and join tabs into splits.
+**[kaptn](https://github.com/alafca/kaptn)**: run Claude Code, Codex, opencode and other coding agents side by side, in one desktop app.
 
 <a href="https://github.com/alafca/kaptn/releases/latest"><img src="https://img.shields.io/github/v/release/alafca/kaptn?style=flat-square&labelColor=071324&color=1f3a5f&logo=github&logoColor=e4dad2&label=download" alt="Download"></a>
 <img src="https://img.shields.io/badge/Rust-daemon-1f3a5f?style=flat-square&labelColor=071324&logo=rust&logoColor=e4dad2" alt="Rust">
