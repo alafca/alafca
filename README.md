@@ -15,14 +15,20 @@ Before that, almost two years at a fintech startup in Austria, where I worked on
 
 ## Projects
 
-<a href="https://github.com/alafca/kaptn"><img src="kaptn.png" width="80" alt="kaptn's logo: an anchor"></a>
-
-**[kaptn](https://github.com/alafca/kaptn)**: run Claude Code, Codex, opencode and other coding agents side by side, in one desktop app.
-
-<a href="https://github.com/alafca/kaptn/releases/latest"><img src="https://img.shields.io/github/v/release/alafca/kaptn?style=flat-square&labelColor=071324&color=1f3a5f&logo=github&logoColor=e4dad2&label=download" alt="Download"></a>
-<img src="https://img.shields.io/badge/Rust-daemon-1f3a5f?style=flat-square&labelColor=071324&logo=rust&logoColor=e4dad2" alt="Rust">
-<img src="https://img.shields.io/badge/Tauri-React-1f3a5f?style=flat-square&labelColor=071324&logo=tauri&logoColor=e4dad2" alt="Tauri and React">
-<img src="https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-1f3a5f?style=flat-square&labelColor=071324" alt="Windows, macOS, Linux">
+<table>
+  <tr>
+    <td rowspan="2" width="96" align="center"><a href="https://github.com/alafca/kaptn"><img src="https://raw.githubusercontent.com/alafca/kaptn/main/app/src-tauri/icons/128x128%402x.png" width="80" alt="kaptn's logo: an anchor"></a></td>
+    <td><b><a href="https://github.com/alafca/kaptn">kaptn</a></b>: run Claude Code, Codex, opencode and other coding agents side by side, in one desktop app.</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/alafca/kaptn/releases/latest"><img src="https://img.shields.io/github/v/release/alafca/kaptn?style=flat-square&labelColor=071324&color=1f3a5f&logo=github&logoColor=e4dad2&label=download" alt="Download"></a>
+      <img src="https://img.shields.io/badge/Rust-daemon-1f3a5f?style=flat-square&labelColor=071324&logo=rust&logoColor=e4dad2" alt="Rust">
+      <img src="https://img.shields.io/badge/Tauri-React-1f3a5f?style=flat-square&labelColor=071324&logo=tauri&logoColor=e4dad2" alt="Tauri and React">
+      <img src="https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-1f3a5f?style=flat-square&labelColor=071324" alt="Windows, macOS, Linux">
+    </td>
+  </tr>
+</table>
 
 ## Publications
 
